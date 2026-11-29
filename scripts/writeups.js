@@ -30,7 +30,7 @@ const Writeups = k({
             "#f59e0b" :
             "#22c55e";
 
-        const writeups = S([{
+        const writeups = S([/*{
                 id: "emoji_captcha",
                 title: "Emoji CAPTCHA",
                 subtitle: "srdnlen CTF 2026 - Bypassing a robot image classification authenticator",
@@ -1310,7 +1310,7 @@ if __name__ == "__main__":
 
           <img class="writeup-img" src="/images/writeups/Emoji_CAPTCHA/firstblood.png" alt="First Blood message" width="800">
         `,
-            },
+            },*/
 
             {
                 id: "eye_on_the_sky",
@@ -1688,7 +1688,7 @@ public class LevelComplete : MonoBehaviour
           <p><img class="writeup-img" src="/images/writeups/Drippy_Adventures/flagPart3.png" alt="Flag Part 3"></p>
           <p>This gives us another part of the flag, <code>_0f_G4M35</code>.</p>
           <p><img class="writeup-img" src="/images/writeups/Drippy_Adventures/sign5.png" alt="Sign 5"></p>
-          <p>We are told that the next flag fragment is at a specified coordinate in another scene. If we take a quick look at some of the other scenes (press <code>v</code> if you are following along), they all seem to look the same. There are multiple ways of finding the next flag fragment, but the path I would like to highlight here is file size. If we look at the Drippy Adventures_Data folder, we find all the scene files labeled level{Number}. We see that scenes 0 and 1 have an abnormal size (1944 KB and 618 KB respectively) While every other scene has either 329 KB or 18KB. This is with the exception of level176 with the abnormal size of 1115 KB. From this data, we can make a hierarchy of levels to check out first. Since level176 has the most abnormal size, we should check that level out first to see what is taking up all that space. Next, we should check out the 349 KB files to see why they have greater size. Lastly, if we have not found anything yet, we should check the nearly empty 18 KB levels one by one.</p>
+          <p>We are told that the next flag fragment is at a specified coordinate in another scene. If we take a quick look at some of the other scenes (press <code>v</code> if you are following along), they all seem to look the same. There are multiple ways of finding the next flag fragment, but the path I would like to highlight here is file size. If we look at the <code>Drippy Adventures_Data</code> folder, we find all the scene files labeled level{Number}. We see that scenes 0 and 1 have an abnormal size (1944 KB and 618 KB respectively) While every other scene has either 329 KB or 18KB. This is with the exception of level176 with the abnormal size of 1115 KB. From this data, we can make a hierarchy of levels to check out first. Since level176 has the most abnormal size, we should check that level out first to see what is taking up all that space. Next, we should check out the 349 KB files to see why they have greater size. Lastly, if we have not found anything yet, we should check the nearly empty 18 KB levels one by one.</p>
           <p>To get to each particular scene, you can use the same function above using the same scene index as stated in the file naming convention. Unity auto names its scenes level{number} where the number is the index stored for that scene. This makes our code convenient for this step.</p>
           <pre><code>if (current.bKey.wasPressedThisFrame)
           {
@@ -1704,7 +1704,7 @@ public class LevelComplete : MonoBehaviour
           <p>With this method, I was able to get into the box and recover another part of the flag and 2 more signs.</p>
           <p><img class="writeup-img" src="/images/writeups/Drippy_Adventures/flagPart4.png" alt="Part 4 of the Flag"></p>
           <p><img class="writeup-img" src="/images/writeups/Drippy_Adventures/underwaterBoxSigns.png" alt="Underwater Box Signs"></p>
-          <p>This gives us another part of the flag, <code>_m45T3r_0F_</code>.</p>
+          <p>This gives us another part of the flag, <code>_m45Ter_0F_</code>.</p>
           <p>The sign on the left reveals that the last part of the flag is &quot;in our hearts&quot;, i.e. is inside the player. As always, there are a lot of ways of getting to this flag, such as deleting the character model in Player.cs, or removing the scroll cap on the player&#39;s scroll wheel zoom. I opted for the latter. in HandleCameraZoom() in Player.cs, simply remove the</p>
           <pre><code>this.currentBehindZoomDistance = Mathf.Clamp(this.currentBehindZoomDistance, min, normalMaxCameraDistance);
           </code></pre>

@@ -173,7 +173,7 @@ const SectionsBottom = P(
     '<div class="main-block"><div class="text-block">' +
     "<h2>Contact</h2>" +
     "<p>To contact me, email me at djf1517@gmail.com or shoot me a dm on discord (@dashel1).</p>" +
-    "<p>I'll usually respond within 1-2 days by email and a couple hours by discord.</p>" +
+    "<p>I'll usually respond within a day by email and a couple hours by discord.</p>" +
     "</div></div>" +
     '<div class="three-animation"></div>',
     4
