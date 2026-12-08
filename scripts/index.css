@@ -115,7 +115,7 @@ canvas#threejs {
    Layout blocks
    ========================================================= */
 
-.hero-block {
+.intro-block {
     display: flex;
     align-items: center;
     justify-content: center;

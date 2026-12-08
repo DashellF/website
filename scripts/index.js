@@ -7,194 +7,17 @@ import {
     s as l,
     d as k,
     r as S,
-    F as W,
-    B as A,
-    C as T,
-    t as I,
     L as P,
     o as D,
     v as x,
 } from "./entry.js";
 
-const ce = { class: "prize-container" };
-const le = { class: "card" };
-const ue = { class: "side front" };
-const he = { class: "info" };
-
-const fe = k({
-    __name: "Projects",
-    setup() {
-        const s = S([{
-                name: `Trash Detection App (<a class="link" href="https://github.com/WilyHyperion/RandomForestHacks/tree/main/backend" target="_blank" rel="noopener noreferrer">Scrapboard</a>)`,
-                items: [
-                    "custom trained AI model",
-                    "ngrok connected backend",
-                    "expo go app configuration",
-                    "mongodb login sql database",
-                ],
-            },
-            {
-                name: `Emotion Recognition App (<a class="link" href="https://github.com/DashellF/Sparkhub-Hackathon-Facial-Recognition-App" target="_blank" rel="noopener noreferrer">Emoti</a>)`,
-                items: [
-                    "custom trained AI model",
-                    "mongodb",
-                    "can run as a website, IOS app, and Android app",
-                ],
-            },
-            {
-                name: `<a class="link" href="https://github.com/DashellF/space-project" target="_blank" rel="noopener noreferrer">Space Simulator</a>`,
-                items: [
-                    "godot game engine",
-                    "runs as an app on android and on any computer",
-                    "Includes a rocket orbit/travel simulator impementing Hohmann Transfers",
-                ],
-            },
-            {
-                name: `<a class="link" href="https://github.com/AV-FactChecker/AV-ai-FactChecker" target="_blank" rel="noopener noreferrer">Real-time Fact Checker</a>`,
-                items: [
-                    "real time audio tracking with whisper",
-                    "uses gpt api",
-                    "runs a website database for long term runs",
-                ],
-            },
-            {
-                name: "Domain Hardening Script",
-                items: [
-                    "dc script that secures the whole network",
-                    "uses pingcastle and hardeningkitty for further safety",
-                    "audits all ports and services across all machines",
-                ],
-            },
-            {
-                name: "Raspberry Pis",
-                items: ["several escape room puzzles", "custom mousepad with conductive paper", "Use of breadboards, motors, and many types of sensors"],
-            },
-            {
-                name: `<a class="link" href="https://github.com/DashellF/website" target="_blank" rel="noopener noreferrer">This Website!</a>`,
-                items: [
-                    "surprisingly lightweight!",
-                    "no imports required!",
-                    "uses vue.js and nuxt framework to render 3d objects.",
-                    "implements random generation for trees, path, leaves, and more"
-                ],
-            },
-        ]);
-
-        return (i, a) => (
-            m(),
-            g("div", ce, [
-                (m(!0),
-                    g(
-                        W,
-                        null,
-                        A(T(s), (r, n) => (
-                            m(),
-                            g("div", { key: n, class: "card-container" }, [
-                                l("span", le, [
-                                    l("div", ue, [
-                                        l("div", he, [
-                                            l("h2", { innerHTML: r.name }, null, 8, ["innerHTML"]),
-                                            l("p", null, [
-                                                l("ul", null, [
-                                                    (m(!0),
-                                                        g(
-                                                            W,
-                                                            null,
-                                                            A(r.items, (o) => (m(), g("li", { key: o }, I(o), 1))),
-                                                            128
-                                                        )),
-                                                ]),
-                                            ]),
-                                        ]),
-                                    ]),
-                                ]),
-                            ])
-                        )),
-                        128
-                    )),
-            ])
-        );
-    },
-});
-const ve = fe;
-
-const Ue = { class: "page-container" };
-const Ve = { class: "three-animation" };
-
-const Hero = P(
-    '<div class="hero-block">' +
-    '<div class="text-block">' +
-    "<h2>Hi there!</h2>" +
-    "<p>Hi, my name is Dashell and I am aspiring for a career in cybersecurity/software engineering!</p>" +
-    "</div>" +
-    "</div>",
-    1
-);
-
-const ScrollHint = P(
-    '<div id="scroll-text" class="">' +
-    "<p>scroll</p>" +
-    '<svg width="100%" height="100%" viewBox="0 0 10 10" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:serif="http://www.serif.com/" id="scroll-arrow">' +
-    '<path d="M2,5 L5,8 L 8,5"></path>' +
-    "</svg>" +
-    "</div>",
-    1
-);
-
-const SectionsTop = P(
-    '<div class="three-animation"></div>' +
-    '<div class="main-block" id="about-me"><div class="text-block">' +
-    "<h2>About Me</h2>" +
-    "<p>I'm currently a sophmore in college studying computer science.</p>" +
-    "<p>I do a lot of cybersecurity competitions including ccdc, cptc, and lots of ctfs.</p>" +
-    "<p>I also like being active, running, and coding in general.</p>" +
-    "<p>If you are interested in reading some of my ctf writeups, click to the right.</p>" +
-    "</div></div>" +
-    '<div class="section-heading">' +
-    "<h2>Projects</h2>" +
-    "</div>",
-    3
-);
-
-const SectionsBottom = P(
-    '<div class="main-block"><div class="text-block">' +
-    "<h2>Experience</h2>" +
-    "<p>I was on my high school's cyber competition team my senior year, participating in many ctfs and Cyberpatriot.</p>" +
-    "<p>I did cptc and ccdc my freshman year at SDSU. I'm now the competition lead for the SDSU Cyber Defense Team.</p>" +
-    "<p>I've also been doing ctfs every week for over a year now (My solo account is <a class=\"link\" href=\"https://ctftime.org/team/419145\" target=\"_blank\" rel=\"noopener noreferrer\">JAGIC</a> and I do ctfs with <a class=\"link\" href=\"https://ctftime.org/team/220336\" target=\"_blank\" rel=\"noopener noreferrer\">L3AK</a>.)</p>" +
-    "</div></div>" +
-    '<div class="main-block"><div class="text-block">' +
-    "<h2>Skills</h2>" +
-    "<p>For ctfs, I usually do really well in <strong>rev</strong>, <strong>osint</strong>, and <strong>misc</strong>, and I can hold my own in <strong>forensics</strong> and <strong>hardware</strong>. I've just started competing with L3AK, but I used to do ctfs solo.</p>" +
-    "<p>I really enjoy tweaking, hardening, and breaking into windows machines. Hardening scripts are also fun to make, and are decent in competitions.</p>" +
-    "<p>I am affluent with many developer tools such as git, expo go, React, MongoDB, ngrok, Godot, Raspberry Pis, and GDB.</p>" +
-    "<p>Here is my <a class=\"link\" href=\"/resume.pdf\">resume</a>, including a lot of this and more!</p>" +
-    "</div></div>" +
-    '<div class="main-block"><div class="text-block">' +
-    "<h2>Contact</h2>" +
-    "<p>To contact me, email me at djf1517@gmail.com or shoot me a dm on discord (@dashel1).</p>" +
-    "<p>I'll usually respond within a day by email and a couple hours by discord.</p>" +
-    "</div></div>" +
-    '<div class="three-animation"></div>',
-    4
-);
-
-const Tail = P(
-    '<div class="three-animation"></div>' +
-    '<div class="three-animation"></div>' +
-    '<footer id="site-footer">' +
-    '<p class="author">' +
-    '<span class="madeby">This website was made by ' +
-    '<a class="link" href="https://github.com/DashellF/website" target="_blank" rel="noopener noreferrer">me!</a>' +
-    "</span>" +
-    "<br>" +
-    '<span class="inspo">Inspiration from ' +
-    '<a class="link" href="https://glacierctf.com" target="_blank" rel="noopener noreferrer">glacierctf.com</a>' +
-    "</span>" +
-    "</p>" +
-    "</footer>",
-    3
-);
+const initialScroller = document.getElementById("index-scroll");
+const homepageContent = P(initialScroller.firstElementChild.outerHTML, 1);
+let initialScrollTop = initialScroller.scrollTop;
+initialScroller.addEventListener("scroll", () => {
+    if (initialScroller.isConnected) initialScrollTop = initialScroller.scrollTop;
+}, { passive: true });
 
 const Qe = 30;
 
@@ -516,7 +339,7 @@ const Xe = k({
             } else {
                 applyRotatorFallback();
                 requestAnimationFrame(() => {
-                    if (indexScroller && typeof indexScroller.scrollTop === "number") indexScroller.scrollTop = 0;
+                    if (indexScroller) indexScroller.scrollTop = initialScrollTop;
                     else window.scrollTo(0, 0);
                     applyRotatorFallback();
                 });
@@ -559,8 +382,6 @@ const Xe = k({
         });
 
         return () => {
-            const Academic = ve;
-
             const sceneClass =
                 "scene" + (isWriteups.value ? " is-writeups" : "") + (noAnim.value ? " no-anim" : "");
 
@@ -570,14 +391,7 @@ const Xe = k({
                     l("div", { class: "view-rotator" }, [
                         l("section", { class: "view index-view" }, [
                             l("div", { id: "index-scroll", class: "view-scroll" }, [
-                                g("div", Ue, [
-                                    l("div", Ve, [Hero]),
-                                    ScrollHint,
-                                    SectionsTop,
-                                    x(Academic),
-                                    SectionsBottom,
-                                    Tail,
-                                ]),
+                                homepageContent,
                             ]),
                         ]),
                         l("section", { class: "view writeups-view" }, [

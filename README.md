@@ -1,42 +1,33 @@
 # Website
----
 
-This website is viewable at: https://dashellfinn.me.
+This website is viewable at [dashellfinn.me](https://dashellfinn.me).
 
-If you make your own website from this source code, a small "inspired by" note at the bottom would be nice :)
- 
+If you make your own website from this source code, great! Go nuts!
 
-Go nuts!
+## Run locally
 
---- 
+From the repository root, run a static file server with Python. The site has no build step or npm install.
 
+```sh
+python -m http.server 8080 --bind 0.0.0.0
+```
 
+Open [localhost:8080](http://localhost:8080).
 
+## Where to edit
 
-no requirements or installs necessary :)
+| File | What it contains |
+| --- | --- |
+| `index.html` | Homepage content, including the `intro-block`, About Me, projects, experience, skills, contact, and footer. The browser can display this content before JavaScript runs. |
+| `scripts/index.js` | Homepage scrolling, navigation between the homepage and writeups, and URL handling. It reuses the homepage markup from `index.html` when Vue mounts. |
+| `scripts/index.css` | Homepage styles, layout, and transitions between views. |
+| `scripts/writeups.js` and `scripts/writeups.css` | Writeup content, expand and collapse behavior, image loading, and styles. The writeup JavaScript loads on demand. |
+| `scripts/entry.js` | Bundled Vue and Nuxt runtime, app startup, and deferred loading of the 3D scene. |
+| `scripts/scene.js` | Bundled Three.js and the custom forest scene, including the camera, path, foliage, and leaves. Search for `class ThreeScene` to find the site-specific scene code. |
+| `scripts/vue.js` | Helper for managing page metadata. |
+| `images/`, `fonts/`, and `resume.pdf` | Images, local Poppins fonts, and the linked résumé. |
+| `_payload.json` | Empty static Nuxt payload for the homepage. |
 
-run with  
-`python3 -m http.server 8080 --bind 0.0.0.0`
+## 3D rendering
 
-Its supprisingly lightweight, most of the lifting comes from the user viewing the page.  
-Note: Leaf count is by far the biggest contributer to lag...
-
-
-
-
-the code format (needs to be updated):
-
-- index.html: combines everything into one page, no viewable text is made here.
-- images/:
-    - none of the stuff here is required for the website to run, all of it is custom stuff I reference in the 3d model segment of entry.js or index.html in the website logo.
-- fonts/:  
-    - self explanatory, this is where I stored the font.
-- scripts/:
-  - index.js + index.css: where you can find the text you get from scrolling.
-  - vue.js: ui that renders the 3d background
-  - entry.js + entry.css:
-    - Lines 1-8892: Vue renderer
-    - Lines 8893-32171: Three.js renderer, shader chunks, loaders, basically the compiler for 3d rendering.
-    - Lines 32172-32791: The custom stuff I made for the 3d background (camera, trees, leaves, path, etc). This is the stuff you would edit if you want to make your own website.
-    - Lines 32792-33125: Mount and export with Nuxt.
-- _payload.json: useful for if you want multiple pages, I don't so its empty
+The 3D scene loads separately after the page can paint. The renderer holds a still frame while the writeups view is open and resumes animating when you return to the homepage. In `scripts/scene.js`, `_getPixelRatio()` caps canvas resolution at 1.5 times the CSS size per axis, and `addLeafFall()` sets the falling-leaf count to 500 below 900 CSS pixels wide and 1,000 on wider screens.
